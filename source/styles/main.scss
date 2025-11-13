@@ -1,0 +1,27 @@
+@use "./reset.scss";
+@use "./layout.scss";
+@use "./variaveis.scss";
+
+.produto {
+    
+    &__imagem { 
+        width: 100%;
+    }
+
+    &__nome { 
+        font-size: variaveis.$fontSZ_nome_produto;
+        margin: 8px 0;
+    }
+
+    &__descricao { 
+        color: variaveis.$cor_descricao_produto;
+    }
+
+        &--em__destaque { 
+        border: 2px solid variaveis.$cor_border_Gold;
+        padding: 8px;
+        background-color: variaveis.$cor_background_destaque;
+        }   
+}
+
+
